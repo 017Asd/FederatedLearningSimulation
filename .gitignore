@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+results/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
